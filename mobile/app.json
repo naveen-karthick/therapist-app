@@ -1,0 +1,51 @@
+{
+  "expo": {
+    "name": "Therapist",
+    "slug": "therapist",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "dark",
+    "scheme": "therapist",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.therapist.app",
+      "infoPlist": {
+        "NSMicrophoneUsageDescription": "Allow Therapist to use the microphone.",
+        "NSSpeechRecognitionUsageDescription": "Allow Therapist to use speech recognition.",
+        "ITSAppUsesNonExemptEncryption": false
+      }
+    },
+    "android": {
+      "package": "com.therapist.app",
+      "adaptiveIcon": {
+        "backgroundColor": "#0f172a",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false,
+      "permissions": [
+        "android.permission.RECORD_AUDIO"
+      ]
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      "expo-dev-client",
+      [
+        "expo-speech-recognition",
+        {
+          "microphonePermission": "Allow Therapist to use the microphone.",
+          "speechRecognitionPermission": "Allow Therapist to use speech recognition."
+        }
+      ]
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "6a06a146-ed09-46b0-9346-f0827c2ae63e"
+      }
+    }
+  }
+}
